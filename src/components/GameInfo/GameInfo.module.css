@@ -1,0 +1,145 @@
+.container {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  padding: 24px;
+  color: #fff;
+  min-width: 280px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.turnInfo {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.turnLabel {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.turnIndicator {
+  font-size: 32px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.redTurn {
+  background: linear-gradient(135deg, #dc143c 0%, #b91c1c 100%);
+  box-shadow: 0 4px 15px rgba(220, 20, 60, 0.4);
+}
+
+.blackTurn {
+  background: linear-gradient(135deg, #2f4f4f 0%, #1a1a1a 100%);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.turnCount {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.capturedSection {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.capturedGroup {
+  margin-bottom: 12px;
+}
+
+.capturedGroup:last-child {
+  margin-bottom: 0;
+}
+
+.capturedLabel {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+.capturedList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.capturedPiece {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.redPiece {
+  background: #ffefd5;
+  color: #dc143c;
+  border: 2px solid #dc143c;
+}
+
+.blackPiece {
+  background: #f5f5f5;
+  color: #2f4f4f;
+  border: 2px solid #2f4f4f;
+}
+
+.noPieces {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+}
+
+.rules {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.rulesTitle {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.rulesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.rulesList li {
+  margin-bottom: 8px;
+  padding-left: 16px;
+  position: relative;
+}
+
+.rulesList li:last-child {
+  margin-bottom: 0;
+}
+
+.rulesList li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #ffd700;
+}
+
+.highlight {
+  background: rgba(255, 215, 0, 0.2);
+  color: #ffd700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
